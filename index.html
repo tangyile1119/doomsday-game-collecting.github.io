@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>末世游戏收集 - 时间轴展示</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>末世游戏收集</h1>
+            <p>探索末世生存类游戏的发展历程</p>
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="搜索游戏...">
+                <button id="search-btn">搜索</button>
+            </div>
+            <div class="filter-container">
+                <select id="year-filter">
+                    <option value="all">全部年份</option>
+                    <option value="2024">2024</option>
+                    <option value="2023">2023</option>
+                    <option value="2022">2022</option>
+                    <option value="2021">2021</option>
+                    <option value="2020">2020</option>
+                    <option value="2019">2019</option>
+                    <option value="2018">2018</option>
+                    <option value="2017">2017</option>
+                    <option value="2016">2016</option>
+                    <option value="2015">2015</option>
+                    <option value="2014">2014</option>
+                    <option value="2013">2013</option>
+                    <option value="2012">2012</option>
+                    <option value="2011">2011</option>
+                    <option value="2010">2010</option>
+                    <option value="2009">2009</option>
+                    <option value="2008">2008</option>
+                    <option value="2007">2007</option>
+                    <option value="2006">2006</option>
+                    <option value="2005">2005</option>
+                </select>
+                <select id="platform-filter">
+                    <option value="all">全部平台</option>
+                    <option value="PC">PC</option>
+                    <option value="PS4">PS4</option>
+                    <option value="PS5">PS5</option>
+                    <option value="Xbox One">Xbox One</option>
+                    <option value="Xbox Series X/S">Xbox Series X/S</option>
+                    <option value="Switch">Switch</option>
+                    <option value="Android">安卓</option>
+                    <option value="iOS">iOS</option>
+                </select>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="timeline" id="timeline">
+                <!-- 时间轴内容将通过JavaScript动态生成 -->
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 末世游戏收集网 | 探索末世生存类游戏的发展历程</p>
+        </div>
+    </footer>
+
+    <div class="modal" id="game-modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="game-details">
+                <!-- 游戏详情将通过JavaScript动态生成 -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
